@@ -1,10 +1,12 @@
 import React, { useState } from 'react';
 import { X } from 'lucide-react';
+import { motion } from 'framer-motion';
 import { portfolioCategories } from '../mock';
 
 const PortfolioSection = () => {
   const [selectedCategory, setSelectedCategory] = useState('wedding');
   const [lightboxImage, setLightboxImage] = useState(null);
+  const [hoveredImage, setHoveredImage] = useState(null);
 
   const currentCategory = portfolioCategories.find(cat => cat.id === selectedCategory);
 
